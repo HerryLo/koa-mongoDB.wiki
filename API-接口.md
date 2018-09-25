@@ -26,7 +26,7 @@
 |content      |Y       |String   |内容 |
 |title        |Y       |String   |标题 |
 |oneNumber    |Y       |String   |查看人数 |
-|file         |Y       |fromDtaa |图片 |
+|file         |Y       |fromData |图片 |
 |desc         |Y       |String   |描述 |
 |tag          |Y        |Array    |标签 |
 |userId       |Y        |string   |用户ID|
@@ -56,8 +56,39 @@
 
 ### 4.创建评论
 
+#### 请求方式 ```POST```
+
+#### 参数类型：param
+
+|参数|是否必选|类型|说明|
+|:-----|:-------:|:-----|:-----|
+|articleId      |Y      |String   |文章ID|
+|avatarURL      |N      |String   |头像|
+|content        |Y      |String   |评论内容|
+
 ### 5.创建标签
 
+#### 请求方式 ```POST```
+
+#### 参数类型：param
+
+|参数|是否必选|类型|说明|
+|:-----|:-------:|:-----|:-----|
+|content      |Y      |String   |评论内容|
+
 ### 6.更新文章
+
+#### 请求方式 ```PUT```
+
+#### 参数类型：param
+
+|参数|是否必选|类型|说明|
+|:-----|:-------:|:-----|:-----|
+|content      |Y      |String   |文章内容|
+|title      |Y      |String   |文章标题|
+|file      |N      |fromData  |图片|
+|desc      |Y      |String   |文章描述|
+|tag       |Y      |String   |文章标签|
+
 
 ### 7.更新标签
