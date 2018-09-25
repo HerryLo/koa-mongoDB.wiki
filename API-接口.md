@@ -84,9 +84,9 @@
 
 |参数|是否必选|类型|说明|
 |:-----|:-------:|:-----|:-----|
-|content      |Y      |String   |文章内容|
-|title      |Y      |String   |文章标题|
-|file      |N      |fromData  |图片|
+|content   |Y      |String   |文章内容|
+|title     |Y      |String   |文章标题|
+|file      |N      |fromData |图片|
 |desc      |Y      |String   |文章描述|
 |tag       |Y      |String   |文章标签|
 
